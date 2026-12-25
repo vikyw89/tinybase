@@ -7,14 +7,14 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@types/react-dom": "^19.0.4",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^4.3.4",
     "typescript": "^5.8.2",
     "vite": "^6.2.3"
   },
   "dependencies": {
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "reconnecting-websocket": "^4.4.0",
     "tinybase": "^6.0.0"
   }
